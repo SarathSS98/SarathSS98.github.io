@@ -127,6 +127,10 @@
     .portrait::before,.portrait::after{animation:none}
     html{scroll-behavior:auto}
   }
+  figure svg.agn-art{width:100%;height:auto;display:block;border-radius:8px}
+  .agn-art .pulse{animation:pulse 6s ease-in-out infinite;transform-origin:320px 150px}
+  @keyframes pulse{0%,100%{opacity:.45}50%{opacity:.8}}
+  @media (prefers-reduced-motion:reduce){.agn-art .pulse{animation:none}}
 </style>
 </head>
 <body>
@@ -185,37 +189,101 @@
       </div>
       <div>
         <figure>
-          <img src="images/clagn.png" alt="Light curve and spectra of a changing-look AGN" loading="lazy">
-          <figcaption>A changing-look AGN, SDSS J160730.23+560305.6 (z = 0.72). Left: ZTF light curve, with dashed lines marking the spectroscopic epochs. Right: in the bright state (2021) the blue continuum and broad emission lines strengthen.</figcaption>
-        </figure>
-      </div>
-    </div>
+          <svg class="agn-art" viewBox="0 0 640 420" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration of an accreting supermassive black hole and a flaring light curve">
+  <defs>
+    <radialGradient id="aBg" cx="50%" cy="38%" r="75%">
+      <stop offset="0" stop-color="#1b2a63"/>
+      <stop offset=".55" stop-color="#0b1330"/>
+      <stop offset="1" stop-color="#050916"/>
+    </radialGradient>
+    <radialGradient id="aGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#ffd58a" stop-opacity=".95"/>
+      <stop offset=".35" stop-color="#ff9a3c" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff6a2b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="aDisk" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff6b2d" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#ff7a2f"/>
+      <stop offset=".42" stop-color="#ffe0a0"/>
+      <stop offset=".58" stop-color="#fff3d6"/>
+      <stop offset=".82" stop-color="#ff8b3a"/>
+      <stop offset="1" stop-color="#ff6b2d" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="aJet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fb4ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b9d0ff" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="aJet2" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#8fb4ff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#b9d0ff" stop-opacity=".55"/>
+    </linearGradient>
+    <linearGradient id="aCurve" x1="0" x2="1">
+      <stop offset="0" stop-color="#7aa2ff"/>
+      <stop offset=".62" stop-color="#e0a93b"/>
+      <stop offset="1" stop-color="#ff8b3a"/>
+    </linearGradient>
+    <filter id="aBlur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    <filter id="aSoft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
 
-    <!-- 2 -->
-    <div class="chapter flip reveal">
-      <div class="text">
-        <div class="num">02</div>
-        <h3>Selecting the extreme tail</h3>
-        <span class="status">Current work</span>
-        <p>I model each light curve as a damped random walk, which gives a variability amplitude and a characteristic timescale. A simple amplitude cut also picks up sources whose timescale is longer than the light curve can constrain. My selection accounts for this, so that the candidates vary on timescales the data actually resolve.</p>
-        <p class="meta">Tested on spectroscopically confirmed AGN with ZTF light curves.</p>
-      </div>
-      <div>
-        <figure>
-          <img src="images/drw_plane.png" alt="Damped random walk parameter plane with selection boundary" loading="lazy">
-          <figcaption>Variability amplitude against timescale for confirmed AGN. Red stars are selected candidates; gray crosses pass a simple amplitude cut but have timescales beyond a third of the baseline (shaded), where the fit is unconstrained.</figcaption>
-        </figure>
-        <figure>
-          <img src="images/evq_flare.png" alt="ZTF light curve of an extremely variable quasar candidate" loading="lazy">
-          <figcaption>An extremely variable quasar candidate in ZTF, brightening by about 1.5 magnitudes.</figcaption>
+  <rect width="640" height="420" rx="14" fill="url(#aBg)"/>
+
+  <!-- background stars -->
+  <g fill="#dfe7ff">
+    <circle cx="42" cy="38" r="1.1" opacity=".7"/><circle cx="118" cy="92" r=".8" opacity=".5"/>
+    <circle cx="196" cy="26" r="1.2" opacity=".8"/><circle cx="560" cy="44" r="1" opacity=".7"/>
+    <circle cx="604" cy="120" r=".8" opacity=".5"/><circle cx="512" cy="168" r="1.3" opacity=".6"/>
+    <circle cx="74" cy="176" r="1" opacity=".6"/><circle cx="150" cy="210" r=".7" opacity=".4"/>
+    <circle cx="470" cy="22" r=".8" opacity=".6"/><circle cx="590" cy="226" r="1" opacity=".5"/>
+    <circle cx="30" cy="250" r=".9" opacity=".5"/><circle cx="250" cy="60" r=".7" opacity=".5"/>
+    <circle cx="400" cy="72" r="1" opacity=".55"/><circle cx="340" cy="18" r=".8" opacity=".6"/>
+  </g>
+
+  <!-- jets -->
+  <path d="M320 150 L306 6 L334 6 Z" fill="url(#aJet)" opacity=".7" filter="url(#aSoft)"/>
+  <path d="M320 150 L308 280 L332 280 Z" fill="url(#aJet2)" opacity=".35" filter="url(#aSoft)"/>
+
+  <!-- glow -->
+  <circle class="pulse" cx="320" cy="150" r="120" fill="url(#aGlow)" opacity=".55"/>
+
+  <!-- back half of disk -->
+  <ellipse cx="320" cy="150" rx="190" ry="34" fill="none" stroke="url(#aDisk)" stroke-width="18" opacity=".55" filter="url(#aSoft)"/>
+  <!-- lensed upper arc -->
+  <path d="M262 152 A58 58 0 0 1 378 152" fill="none" stroke="#ffcf87" stroke-width="16" opacity=".75" filter="url(#aSoft)"/>
+  <path d="M272 150 A48 48 0 0 0 368 150" fill="none" stroke="#ffcf87" stroke-width="6" opacity=".5" filter="url(#aSoft)"/>
+  <!-- shadow + photon ring -->
+  <circle cx="320" cy="150" r="46" fill="#020308"/>
+  <circle cx="320" cy="150" r="48" fill="none" stroke="#fff1cf" stroke-width="2.2" opacity=".9"/>
+  <!-- front half of disk -->
+  <path d="M130 150 A190 34 0 0 0 510 150" fill="none" stroke="url(#aDisk)" stroke-width="20" filter="url(#aSoft)"/>
+  <path d="M150 152 A170 28 0 0 0 490 152" fill="none" stroke="#fff6e2" stroke-width="3" opacity=".7"/>
+
+  <!-- light curve panel -->
+  <g transform="translate(40 300)">
+    <line x1="0" y1="90" x2="560" y2="90" stroke="#3a4a85" stroke-width="1"/>
+    <line x1="0" y1="0" x2="0" y2="90" stroke="#3a4a85" stroke-width="1"/>
+    <text x="8" y="12" fill="#8c9ad0" font-family="Helvetica, Arial, sans-serif" font-size="11">brightness</text>
+    <text x="520" y="105" fill="#8c9ad0" font-family="Helvetica, Arial, sans-serif" font-size="11">time</text>
+    <path class="curve" d="M0 72 C 25 66, 40 78, 62 70 S 100 64, 122 72 S 160 80, 184 70 S 220 62, 246 70 S 290 76, 312 66 S 340 58, 356 46 S 380 18, 400 14 S 430 12, 446 22 S 480 42, 506 50 S 540 56, 560 54"
+      fill="none" stroke="url(#aCurve)" stroke-width="3" stroke-linecap="round"/>
+    <g fill="#ffd58a">
+      <circle cx="400" cy="14" r="4"/><circle cx="356" cy="46" r="3"/><circle cx="446" cy="22" r="3"/>
+      <circle cx="506" cy="50" r="3" fill="#ff9a3c"/>
+    </g>
+    <g fill="#9fb6ff">
+      <circle cx="62" cy="70" r="2.6"/><circle cx="122" cy="72" r="2.6"/><circle cx="184" cy="70" r="2.6"/><circle cx="246" cy="70" r="2.6"/><circle cx="312" cy="66" r="2.6"/>
+    </g>
+  </g>
+</svg>
+          <figcaption>Illustration of an accreting supermassive black hole, with a light curve showing a sudden brightening.</figcaption>
         </figure>
       </div>
     </div>
 
     <!-- 3 -->
-    <div class="chapter reveal">
+    <div class="chapter flip reveal">
       <div class="text">
-        <div class="num">03</div>
+        <div class="num">02</div>
         <h3>Preparing for Rubin LSST</h3>
         <span class="status">LSST AGN Science Collaboration</span>
         <p>The Rubin Observatory will monitor millions of AGN for ten years and issue alerts for changes within minutes. I co-lead the Alerts Watchlist Taskforce of the LSST AGN Science Collaboration, which prepares watchlists so that extreme AGN events can be recognized in the alert stream and followed up while they are happening.</p>
@@ -229,9 +297,9 @@
     </div>
 
     <!-- 4 -->
-    <div class="chapter flip reveal">
+    <div class="chapter reveal">
       <div class="text">
-        <div class="num">04</div>
+        <div class="num">03</div>
         <h3>VAR-PZ: redshifts from variability</h3>
         <span class="status">PhD · A&amp;A 2026</span>
         <p>Photometric redshifts of AGN are hard to measure because their spectra are nearly featureless power laws. The way an AGN varies depends on its luminosity and on the rest-frame wavelength we observe, so its light curve carries information about its redshift.</p>
@@ -251,9 +319,9 @@
     </div>
 
     <!-- 5 -->
-    <div class="chapter reveal">
+    <div class="chapter flip reveal">
       <div class="text">
-        <div class="num">05</div>
+        <div class="num">04</div>
         <h3>VAR-PZnn: machine-learning redshifts</h3>
         <span class="status">PhD · submitted to A&amp;A</span>
         <p>VAR-PZnn is a neural network that predicts AGN redshifts from optical colors, infrared photometry and light-curve features from the ALeRCE broker. It is designed for the scale of Rubin LSST, and I am now retraining it on a larger multi-wavelength AGN database.</p>
@@ -268,9 +336,9 @@
     </div>
 
     <!-- 6 -->
-    <div class="chapter flip reveal">
+    <div class="chapter reveal">
       <div class="text">
-        <div class="num">06</div>
+        <div class="num">05</div>
         <h3>Finding AGN for 4MOST</h3>
         <span class="status">Current work</span>
         <p>4MOST will take spectra of millions of objects in the southern sky. For its ChANGES survey, I select AGN candidates across the southern sky by modeling their spectral energy distributions, and the resulting catalog is the target list of the main survey.</p>
