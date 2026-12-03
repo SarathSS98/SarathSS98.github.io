@@ -131,6 +131,7 @@
   .agn-art .pulse{animation:pulse 6s ease-in-out infinite;transform-origin:320px 150px}
   @keyframes pulse{0%,100%{opacity:.45}50%{opacity:.8}}
   @media (prefers-reduced-motion:reduce){.agn-art .pulse{animation:none}}
+  .chapter img.logo{width:110px;height:110px;border-radius:12px;margin:.3rem 0 .9rem;box-shadow:0 6px 18px -10px rgba(10,20,60,.45)}
 </style>
 </head>
 <body>
@@ -280,31 +281,16 @@
       </div>
     </div>
 
-    <!-- 3 -->
+    <!-- 4 -->
     <div class="chapter flip reveal">
       <div class="text">
         <div class="num">02</div>
-        <h3>Preparing for Rubin LSST</h3>
-        <span class="status">LSST AGN Science Collaboration</span>
-        <p>The Rubin Observatory will monitor millions of AGN for ten years and issue alerts for changes within minutes. I co-lead the Alerts Watchlist Taskforce of the LSST AGN Science Collaboration, which prepares watchlists so that extreme AGN events can be recognized in the alert stream and followed up while they are happening.</p>
-      </div>
-      <div>
-        <figure>
-          <img src="images/lsst_sim_lc.png" alt="Simulated six-band LSST light curve of a quasar" loading="lazy">
-          <figcaption>Simulated ten-year LSST light curve of a quasar in the six LSST bands (blue: underlying variability; red: LSST observations), from my PhD thesis.</figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <!-- 4 -->
-    <div class="chapter reveal">
-      <div class="text">
-        <div class="num">03</div>
+        <img class="logo" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAM0AAADNBAMAAADpkulaAAAAElBMVEX05tXu4M3u38zs38zPwrA6LR5yTem/AAAWCklEQVR42u2c71cbV5rnP7dKnkWJBbck8A9iTEnY07YbQYG8L2ZOewIOfrfnbJx1/5VJH8+c6XcNRjbu3t7uCAqKnl9tiQI8SXcsVFfIneCYqjsvShICBBZOnO3dk3qBpLqX+tZ97vP7eaqExZsPCwg6Po+ejw8h29+t+PvBmDb4YY7E93GRo+vscvxQ6/mRbn/ddBMny4+QdMhN53GURjmt2qfslULo16crOTd0dttztZk8GacPYA84Omfv2P7stU/V+0Rf5m/+46Yr++rJg7lvTTfLsrqSYnQ3tRZu55ejkdz3zm+HNnxAyN1w8H9VFXb9HfKBO7o1snnPEplt9b2s5ySZ6d9NrX0kQaio/13y9agv7sr42zuRnxZXePntFn+s9UY3HVg92COACgiAUW/Cl97dWCr0tq3fCb9ZwarWu3fOyeZv+e70TmEz/7R5eY0M3obfuumfzkNJmFzN+/ffoV1o3YkX6tsHvyP9DuimAfKFdck7Xo8OYH3/HrxzusH4kPzOONYbxup2ZLqdTCA25cF49L3x9Yjv7s8ePlV/F3RbZTLRSTXt1HbfhZw6jpft/B0epvT3hmPqu4dPROKd4KwcER31jvg6P3TkhG+8Ezt3VBOYwSGFnTjVLltNH06LXLRiOuH2yOaol/cmtkLTjnxyAFoFu/lG7Zj+FDv9oq35eot/clldMqbCkmkTeM5myrgqos7x1Gb/y2N6yLDkmfdnw7xdmi5AySqEpULkTqjpTorbpvvJMe0t7eis+7M8Zn8+Hfn4hVzFLESGY0yHYLfHn5fuHue/t+A3WTEKZcUOO2LanTDCzVxkgmE3PfTgijqmP7WwEWfFydU2otsAeqFUqBjZwHVKhQ5aeHe7eOda1Dv0aE84ZTXXVCIPVHXXsR48cwud41OyG44vBs64nsQ92Q5jJBXB9cxC4U02Q2txPP45iP2tQxZfSGVJ0jLQohkPoatLqf8ug4VpWcQpFfzQTmSPo0QrHX6xRfRGHCvasktgaSUbTYf2xVJ4T+qHYcHaMcL1gauD8s04zTjLEn3JZPJoTLWHJf7wKsul1zfU2HD663NPLvcB7w9m/i0rBreH3vt6a+DC1vDlLlQL/wwk29dsxnMiKfe6xG57IimHrdqXKruZXb6MZVz69eUk8N7C35p97yfMf2lc9S5+M9bXBWen3hH7JZt6R0h5QoQqITJyuUhhUPKJpucDQDzwXiiuuRrD8f4iezJPyZhqJJPJZHBkPX2ij9LrixXp/7fgZvSnb77ZvDz820tJEIO/V1kx+H7/6uUvPul63a/rgNW+pk4cd7k7FQEUKKuVsSwwR9ULB535exIGw30YUqbT6YB2Ho1u63mv78CHTh6NuEvn/75wOZlMJpPJzKW/eTQ8/PSDPsSF88WbpB9fWP277jiLsnmtzvXUasdlrX7V8O1SIfTmrE6BnKuahcX7MPRyHAQb0ye5wdYhOQ5P0dfuSLlQev7J4RuwroVi0geuCB/+x0u7w73uOKqy17zLyJbDWPn27DEevLYvfg+cW1uBRGtYHJ70YqnWbX9o0rJTfr6yS/s717poFJGeLxRvwrULr/tEH1ocn1J74lwwDsVNJ9ttVS5UX2a7StUD9zyQWCoCCHXMiaoVHbxe/Xip+hP3DxSd3nFFeireXXFH+TbizjoAA6jDYl5bmHWV0yuOmlloBTPBPJkdx4zsBZ2YlcCQZwPyipIobenDe157dHvXuFt0etyfoP9KrB/1zqPCxd1bxs3Kl7dvpn7zQR8wuvC+xHg8Bd+QFKpTwQULBfcvRt8FcXh/hHXMFsCo8HPy8f0mFWTDKavMFKAXRGHlrgQqm7OgZKz5O/+9tgx0ZqoqQI6wK928fI7SbJNDncR+qWVQHwT1/ioS7LKSyFhsxCEW6O8xnrMA5V3dfSljmImtEe/AbKet8tbaJ2A0lDzgszZvB8W8eYq+PpovHP32z0OFPuDFUt7sT9zq2GiRDS/uWnDtyU3Qe7EWbMMsTHqXuuYdusvPpi22JVBbyidKZlYe1gfb+woSk4A6Ijfz0+Jqr/ley7IsMxqfBqKFKVMfczLErBeASCl0INGgVYtohYpI0yPdkgDJ4IM+9MJPy2lutZg22Nt71QcgBt971cd7SarfJvdNQAoA/cvJlVd9r/rOQLcdNyGh2qg0wnTTmQr+uDA/X3sUAAyqIgh0g6q5CCKG+YztjOP3vzF/3cn0UcImejSa2D8X630938iLgaVwKhOkJUQqDbxQJmAhkKAfOqnH08fkpi0/XdcTagnlUa/0vAnzcCz/PDP0yc/HWK4pEMoH/dSMfCIVW30hMafPWsfYNK6jvaiQiqMn/Rmle9fj1X8U1CQi9RKqkxihSIumm5r3rp4W5HQdytWhmjfcJTuGMQttSbVSPITMKnoJ1x373C3KJsepDX0SSKXid78FgV4STjOPUi3k0wciNCR/phAzVMVy/h98R9wH/UwBjJlnrZeUZqg63vLtWPU8Dc91Sqr1NEBIvTQwKddGns+C/syTIPGjs9dl9NLyvmMB6OJkIuaGoFb59I+1jfr/3P9HqE5MJJZsbwrQIq/AjNTKWflgRr7O+43Ye6yaYZyBeKG2p+Y051/oddAN40n40eO7EhCF8+eAadxecDrFx6SOmV+/BuglZ/M6QGW5cBetAinU+BBVcEI1G9NzY2QIBOUZRaV9nVwPdFvQa5sj/gzAjgynAF4IMwtKLRc97cnoaUTopZsGKPah3GytMwbvZX8GtQrESwnoxZF1Cbx4qu9DraqN/LhvaH/ccM27Er0BoP3mplZ8I3cmPqg5hS0r5mlmAd2YNOB1RBStmyMfVzFXJ9IS8AFtNrVGhuhs/BY8qTDiABQtUwKBwEb/0shofWc5oZdKcj8OFvOdCSrrrHydZzdCApGjVwFd/NyAcLJWNAvBh+5ndwql25IA9htAJGPOtMUpiqfriOvI9DpATSzMAvupGRv+2ZJhxHrxw8QSL7PUimBuAtpuKYKcHVXOgpNxazsC4MmaIwF/7ClEznnD2SDlFMet5Vlq9dmm4Va4gEaoeL9Ox6kAlUolvh85yQygHdYB7YtZ2BEoIciZjjkyN/BI6bb1EgKIUoZMRTl1Nr0TezBhKRaesQ0JDdnO13gDz7JCAoEDNGK3yi4jIX0WHIWBBIIpRwJV6qBXZXvuzPy2HgB0CGg3dIBgU2GezNjd13M1jisep5GACgXgUG/NXhkL3dVQNgPoMGa3XZNwyzgb3QxfxE0dzwHt4YD2ka3pNmMTah2q68B+nEStOwJUJM+C05qcKioA6UvYyRK09FfohuZkHZamALXrQVxcNJ0TFVxXHDtOpodZBKCvZo/mjGe2iWbQQoJuRM1A2OIUvu5qf5pVlMB3DCBkAEhIZIv44aPpUEPVkYA7OQRoQpuQEwswCasjTmgp2y1bO82aIaC21CegLIQVhObyNKEwokzxvn5pAdUUEtgRSAhzfjfC5U7NH6Aox+6pAAYgpUY8d5qKaTjG4n2qrgTqjXXirZFn7tu4GtkS8LLxzU01jZkZmv2RrORKUcgUQWMW0N6dWUAXV9ZBicrZ5EfHf+JBYTQnijWDD4s5v2CYlqxUDQlUnYYEdOiIU7Php+bJl2N2iOI4H+4o56UTEQnBPgkb0EufbwHUMuHMsVrMm3FEa1AezNkAVGYAw9YDKzumlQWoUpgB9BPlSnA5m/xsGb4CcJqc6ACRA4MrwrKsKCFmM4YF8OJxPg2wPxElQJucqOBOy1+3KuK+yAL7ICaVlBuZVoaZ4Onk+n2Ax0HB6BC8bjhBR9yVa35Gfs61YSS+OWEDDPzTnEQGUmR/ka7PSkCrxXwME+3KMAfawY7jt2Y/T65t2/Rp9md1AxUrfgDHBctViAf5/GIQBLWNatjMAPnSSQA7Z+/j8jVgNPlh6rySJNYsEB8u3oehxOS840HYTDVGpUJ9EFDmGXFkXGGNshpAerFfOw5YoZJgWRaz7XyLLmfChATtOWfkaxExELsWcaFtswjcqSsQd1+oVvTf0oxVwbYFaHlWvWMpRhSY7haAmclpQK4tApb36KjvusRIXQI79tnjnzitkR5xAVRJA4n8uAJxP3x4GGYhNGLf+HF4ZhytUQjqVgCIiak8IMztIiA+GnjYoV9qpUyhNCSB/QH/TPGPVpDbZcsmmlRNtigPybZKSTsLj2abexNUXTEdzkkA1XA6ciCHmslOyr8BjMOHSy3tXXBnQLh53wbSHy3szN+WwDyiEJVux/Hl09Tb9UEqCeSVBFn8KADEncZrJYH03HzmmQIKUAlux4mmHW379lv0J24rZN4R8b2E4woYLLEY8+MDR4nC7Y8IS8G9GEY/yW/bb7Mee8U2idaMj0GYS1HiYxDm6mRcKRXpB0oX82aiXXyoThgqNN8CJxxXA15kDADcabAK8LHvivvt/NMnh4TIiWuqZ6ebXxROmisAg2FMOEPmxx92lYOFKTcvzbfpH7Ub50nZ/Z4C8DwziFXd+s8Wu8B8VijnTZw31c06k9B7IpkE+PO5qW8HHt/80+YNEIlbf6hnATG4m0ztHotD528Ym8PsEewd9HcmD8Iq2Pvm5PVQf2ROlOQEgF00RxTAYBCazzaOrOaF7fHWfbe1sc18sDXllBWQwDYXAcTHbtl81ql40M+WtmdK+V7qjYfo1vwcMMof/PZSsu+rf78B4uIel0QfIIb/5VZ66DfviXZ69peXv/jJt5fMTpp10C2gs07bBedfv5pcSV/Y7EtdtoC+4l8GfncTIHn51199e2O5rtnb29v7cr5SiK6sDglxtBe3V5zd6IPh8mu79LqW7gPxvPFVviEBkheCnBhOrfT/plKpyy/lxuudW+6w3/eWOPWBWnpYcmkz+acsMNB/69uVmwC83/+/h6Ptn/g/s4ZV/xVruDaWen7j3/Te3l7yLXCymz8RG5tfWxd2RzJA8nH5q/yTJtDwr18JOSb+EBj9Rrh2s/T8/stAdMu3H+C089etXLN1pHbiOmEiC1SDxHnV6qMLqm4BImN5Osyo0pylf2GMHunF7egt7alvQ1ZyK5aETHF6iZZOs6zBz5WYLlEyw9v3JNWBBt+1D9/2w8X7IO66oSMetkqD1j2tgoKQCAl6aaZ0FvkJutC430y9Ppfpg77w0vrFC4228ySSlmUlk32gP5v+7Y1XHTU+Out8Hf0HnNqwmbFfPgLENW98y/zjxvEpVVkKt75rv7/QbpTPLwLijme7YyvHmq5fNMZMp/ZdcYxoB8O7ooBBx51wneoh7YauFl2czenvirNsFDZcx/y9ApGNdH8lMf6rjiUFz54U8hG58E1kydFb3+jqfUD/Yjr0Zooht6UFaFV1C6f0HXc0y/aMU345K6FWdEK3QLQCQqIVGbs3HPNNzzO1+HMr/7vLfSQv/vrFdKVuDX/z08tS1QvDOycl9g7r772ecW78x/X/cylJcrj8jVl7JdMQ7N3qUns9Aadnurl5L28KSxKs2ER+rhL3RZ3IZ29Lt0u8Spf+XDUI//XrtLCwGLaGkyjre6bb8geptekh/4vK9mSjVpdEX/qXlaX3vm+cV6ntG5FbuPj6uve36VpQt+Se1VfZM2RvOIfkNAiCwNq0glp/XVibQX9gbfbDMiEw4l2NNgqRb5sTblnlCOpWQC53tQSUccOwvEwFwrJbCY9mrQLFofXsAfXrKzcyxsCXtZuWkY4uepfcqcr2JV/y5bBhpX77U19W3s9djup9wBfGOT5g+YvX/3n3d5cyF3Wa0Lv1xXvpwDq8nr0j+iAA1EC634WCjlypKKxEQmM6y+kRsQKYYRz2ENWBq8pLKZCqEIq1vNvWvFbuML8FrT6ujmNyEObQqnJtDph3EhJCBWJlrhVJLDqeowHcl60+oXkncucO6pU92FP/elxlzFsyzuJKeAH26oHnMPe5LI/FydXWuQcPJ/1Wdgndi762VRxwuwGAqQAySM7fbpsDq9D8GrYfvRF3yJ4tP2rOA7o8UdhX6CqDi4BYw3f0IqADBVjRWAgwuu/H3ASDrtkK1nvDUZMKtEmAQi+NrsTZq1HWw3GgOv8rBaQjE2DbWwE9P69AfOTCi08/WwSq3fNvcU9nq48n5aVnEKWpASQ7eXNTAOTNHUtogELoziDssDwGWKwCJov3IXTQSwUMYMk5vqxj69l2AsA00BI2KxMzADJqx2rbASDNsaPp4cwq1YlyKEH390S3UILAR0ADPXCkQwd1HjhipVOqmeXMrsvuZDuOIxkF/sE2PLRr05AokBitmeEYQOgfjv0AHSytGQKoG73gjIhINStVhGRX0UVIbLZr5FIAyj/WpxNdme8nnAG9avfk7xgbMUcIQqc9vNtOTI+5gGkbHKnCaLNgh6aE/UnVC47wswrMzXCGAJhiX4M4QHRnAdc8qE0C2xKUW16J12r4veAYO4YL7ALCNJAofZAyb7KApuIeezAmbxbGLNBPfad7vKAPe7KFcBIESIrTkYZ6Ckg1WuWiexKqYU7o9tnQnAX9eJrQ/TlofTXcPeZjdIl/KjkNTBhoAy0ka3klkY0Or0QvzfwlZrFiAsTP48cVKqNeAtiRWyM98UGcFh9YBcdnGx26CswOOumHTjMvsd++S10G2T8LqFHMXuKsSDRTfIRRzVYwhzjo2dN1icBtlh7MlvjqZ+upXGNUgjZDVU73Es/lCAFLoJG+aJWwm0q/uvQJ3HnZDIJEfj22lgumU8avX4cqON2eF00c93cis/gx5gzKyC23bWSL5nklyaidR077USK9GBbMfGRW7HWgvuZQsXrYHx/D160W6oH2E0OdRkx4U04ZwIgnFgDfVsyAXnNwp3rhg91K66Hq1ci3JZ9++qtPVRtHmIsgZlYYq1QqFbZjkYpS27nQ2JKw7/jLVvq0+k+La0cJBmoAOqVH1q/rjO2PAGbJsgHtOkDKwR0F/JEs4ETGGDC1CijU5JAIENl2HkGrwDohnhtVgN7FA0Z8e9UFIQIDMO+EChJeZQKg5vnQbEPy9mdAq8qddam7NMKfXEffYTMv0K7NdADCKIQKwsa2ApHPaYBpeaAyHVeCdoPibJd+7BNwtosAMscMoemWQ4D8sisBV60AMvSaRgREuNaWkPrc3D15HCYIVKJ7LA807HBQkpgp2uuzwDWZAAZnVBkYNCfqAOuzwFy4C7jT7WBpv1e6aUC7FQQIS5pxA2LCAoQMhQJhubHNk4AVK3R56gM0XXFqEoiaHLPTNDP7sRATt2YY7SoesT7rcBmU6DGP5OjPBmxnRfzedh1P6PFnrDGxFjoekN8Z+aPnlAoBoMJytKkMHMDL13wVIus6c6b8gXXIVBzuCaVLnq011eoaq/51vj8kx//191PoHwZHqx8GR/0wdIve9JqS72s9Ab3k34ITeKqS6+J19SAvR/PXP+D7d37E4f+/9/xUzq7rfrD1BCfca+dnh2zlKkfm0tGvY518rR/54Ay80vH5o5z+P8gHlR78nEqHhev05So/7s+POD/a02NydLoNNewKp9X4oh/3568b578A1kY3920xlyYAAAAASUVORK5CYII=" alt="VAR-PZ logo" width="110" height="110">
         <h3>VAR-PZ: redshifts from variability</h3>
         <span class="status">PhD · A&amp;A 2026</span>
         <p>Photometric redshifts of AGN are hard to measure because their spectra are nearly featureless power laws. The way an AGN varies depends on its luminosity and on the rest-frame wavelength we observe, so its light curve carries information about its redshift.</p>
         <p>VAR-PZ turns damped-random-walk fits to the light curves into a redshift probability and combines it with SED fitting. The variability prior removes many of the wrong solutions that SED fitting alone allows.</p>
-        <p class="meta"><a href="https://doi.org/10.1051/0004-6361/202557223">Paper</a> · <a href="https://github.com/SarathSS98/VAR-PZ">Code on GitHub</a></p>
+        <p class="meta"><a href="https://doi.org/10.1051/0004-6361/202557223">Paper</a> · <a href="https://github.com/SarathSS98/VAR-PZ">Code on GitHub</a> · <a href="https://astrobites.org/2025/09/22/quasar-variability-photo-z/">Featured on Astrobites</a></p>
       </div>
       <div>
         <figure>
@@ -319,9 +305,9 @@
     </div>
 
     <!-- 5 -->
-    <div class="chapter flip reveal">
+    <div class="chapter reveal">
       <div class="text">
-        <div class="num">04</div>
+        <div class="num">03</div>
         <h3>VAR-PZnn: machine-learning redshifts</h3>
         <span class="status">PhD · submitted to A&amp;A</span>
         <p>VAR-PZnn is a neural network that predicts AGN redshifts from optical colors, infrared photometry and light-curve features from the ALeRCE broker. It is designed for the scale of Rubin LSST, and I am now retraining it on a larger multi-wavelength AGN database.</p>
@@ -336,9 +322,9 @@
     </div>
 
     <!-- 6 -->
-    <div class="chapter reveal">
+    <div class="chapter flip reveal">
       <div class="text">
-        <div class="num">05</div>
+        <div class="num">04</div>
         <h3>Finding AGN for 4MOST</h3>
         <span class="status">Current work</span>
         <p>4MOST will take spectra of millions of objects in the southern sky. For its ChANGES survey, I select AGN candidates across the southern sky by modeling their spectral energy distributions, and the resulting catalog is the target list of the main survey.</p>
